@@ -1,1 +1,1 @@
-**Focusing on learning experience  and gaining knowledge of `Machine learning Algorithms` and `Data exploration`**
+**Focusing on learning experience  and gaining knowledge from `Machine learning Algorithms` and `Data exploration`**
